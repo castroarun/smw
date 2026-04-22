@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SMW Meeting Notes</title>
+<link rel="stylesheet" href="assets/shared.css">
+</head>
+<body>
+
+<aside class="sidebar" id="sidebar"></aside>
+
+<main class="content">
+  <div class="wrap">
+
+    <!-- Top bar -->
+    <div class="top-bar">
+      <span class="id">SMW / ARCHIVE</span>
+      <span class="sep"></span>
+      <span class="date">LIFE SKILLS &middot; FOR BUSINESS</span>
+      <span class="edition">ALL MEETINGS</span>
+    </div>
+
+    <!-- Landing hero -->
+    <section class="landing-hero">
+      <div class="landing-hero-left">
+        <div class="kicker">// Team meeting archive</div>
+        <h1>SMW<br>Meeting<br><span class="accent">Notes.</span></h1>
+        <div class="stats">
+          <div class="stat">
+            <b id="count-meetings">—</b>
+            Meetings
+          </div>
+          <div class="stat">
+            <b id="count-speakers">—</b>
+            Speakers
+          </div>
+          <div class="stat">
+            <b id="count-tags">—</b>
+            Tags
+          </div>
+        </div>
+      </div>
+      <div class="landing-hero-right">
+        <p>Structured visual summaries of our team calls. Each lesson preserved as a <b>framework</b> you can revisit — searchable, taggable, and built to last.</p>
+        <div class="shortcut">Press <kbd>/</kbd> to jump to search</div>
+      </div>
+    </section>
+
+    <!-- Search section -->
+    <section class="search-section">
+      <div class="search-section-head">
+        <span class="n">01</span>
+        <span class="label">Search the archive</span>
+        <span class="sep"></span>
+      </div>
+
+      <div class="search-input-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.35-4.35"></path>
+        </svg>
+        <input
+          type="search"
+          id="search-input"
+          placeholder="Try 'family', 'comfort zone', 'Sathish'…"
+          autocomplete="off"
+          spellcheck="false"
+        >
+        <button id="search-clear" class="search-clear" aria-label="Clear">×</button>
+      </div>
+
+      <div class="tag-filters" id="tag-filters"></div>
+      <div class="search-meta" id="search-meta"></div>
+    </section>
+
+    <!-- Results -->
+    <div class="results" id="results"></div>
+
+    <div class="empty-state" id="empty-state" hidden>
+      <div class="empty-glyph">∅</div>
+      <h3>No meetings match that.</h3>
+      <p>Try a different keyword, or click a tag above to browse.</p>
+    </div>
+
+    <!-- Colophon -->
+    <footer class="colophon">
+      <span>SMW Notes &middot; Set in Archivo Black &bull; Manrope &bull; DM Mono</span>
+      <span id="last-updated"></span>
+    </footer>
+
+  </div>
+</main>
+
+<script src="assets/sidebar.js"></script>
+<script src="assets/search.js"></script>
+
+</body>
+</html>
